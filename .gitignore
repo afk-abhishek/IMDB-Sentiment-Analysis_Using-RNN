@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# environment variables
+.env
+
+# vscode settings
+.vscode/
+
+# OS files
+.DS_Store
